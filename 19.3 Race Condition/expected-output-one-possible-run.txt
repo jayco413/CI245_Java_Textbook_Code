@@ -1,0 +1,3 @@
+Expected total:       200000
+Without synchronized: 131629
+With synchronized:    200000

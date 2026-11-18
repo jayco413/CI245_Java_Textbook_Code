@@ -1,0 +1,31 @@
+Car 9 arrived.
+Car 7 arrived.
+Car 5 arrived.
+Car 10 arrived.
+Car 6 arrived.
+Car 3 arrived.
+Car 2 arrived.
+Car 8 arrived.
+Car 4 arrived.
+Car 1 arrived.
+Car 9 parked. Spaces in use: 1
+Car 5 parked. Spaces in use: 2
+Car 7 parked. Spaces in use: 3
+Car 5 left. Spaces in use: 2
+Car 10 parked. Spaces in use: 3
+Car 7 left. Spaces in use: 2
+Car 6 parked. Spaces in use: 3
+Car 9 left. Spaces in use: 2
+Car 3 parked. Spaces in use: 3
+Car 6 left. Spaces in use: 2
+Car 2 parked. Spaces in use: 3
+Car 2 left. Spaces in use: 2
+Car 8 parked. Spaces in use: 3
+Car 10 left. Spaces in use: 2
+Car 4 parked. Spaces in use: 3
+Car 3 left. Spaces in use: 2
+Car 1 parked. Spaces in use: 3
+Car 4 left. Spaces in use: 2
+Car 8 left. Spaces in use: 1
+Car 1 left. Spaces in use: 0
+All 10 cars have left. Most cars parked at once: 3

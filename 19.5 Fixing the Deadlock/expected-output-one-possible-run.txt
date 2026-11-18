@@ -1,0 +1,23 @@
+Part 1: lock ordering
+Thread 1 started
+Thread 2 started
+Thread 1 holding resource 1
+Thread 1 holding resource 2
+Thread 2 holding resource 1
+Thread 2 holding resource 2
+Part 1 finished: no deadlock
+
+Part 2: timeouts
+Thread 1 started
+Thread 2 started
+Thread 1 holding resource 1
+Thread 2 holding resource 2
+Thread 1 gave up resource 1 to try again
+Thread 2 gave up resource 2 to try again
+Thread 2 holding resource 2
+Thread 1 holding resource 1
+Thread 2 gave up resource 2 to try again
+Thread 1 holding resource 2
+Thread 2 holding resource 2
+Thread 2 holding resource 1
+Part 2 finished: no deadlock

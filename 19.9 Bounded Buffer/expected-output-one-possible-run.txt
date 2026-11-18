@@ -1,0 +1,41 @@
+Produced 1
+    Consumed 1
+Produced 2
+Produced 3
+    Consumed 2
+Produced 4
+Produced 5
+Produced 6
+    Consumed 3
+Produced 7
+Produced 8
+    Consumed 4
+Produced 9
+    Consumed 5
+Produced 10
+    Consumed 6
+Produced 11
+Produced 12
+    Consumed 7
+Produced 13
+    Consumed 8
+    Consumed 9
+Produced 14
+Produced 15
+    Consumed 10
+Produced 16
+    Consumed 11
+    Consumed 12
+Produced 17
+    Consumed 13
+Produced 18
+Produced 19
+    Consumed 14
+    Consumed 15
+Produced 20
+    Consumed 16
+    Consumed 17
+    Consumed 18
+    Consumed 19
+    Consumed 20
+Consumer total: 210

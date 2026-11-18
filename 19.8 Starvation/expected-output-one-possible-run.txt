@@ -1,0 +1,9 @@
+Unfair lock:
+  Thread 1: 24 turns
+  Thread 2: 375 turns
+  Thread 3: 119 turns
+
+Fair lock:
+  Thread 1: 172 turns
+  Thread 2: 171 turns
+  Thread 3: 171 turns
