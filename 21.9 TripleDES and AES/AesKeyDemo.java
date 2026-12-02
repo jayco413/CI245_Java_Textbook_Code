@@ -1,3 +1,4 @@
+import java.security.GeneralSecurityException;
 import java.security.spec.KeySpec;
 import javax.crypto.SecretKey;
 import javax.crypto.SecretKeyFactory;
@@ -11,7 +12,7 @@ public class AesKeyDemo {
     }
 
     public static SecretKey keyFromPassword(String password, String salt)
-            throws Exception {
+            throws GeneralSecurityException {
         SecretKeyFactory factory =
             SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256");
         KeySpec spec = new PBEKeySpec(

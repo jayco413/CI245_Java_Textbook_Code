@@ -1,0 +1,2 @@
+Shared secret: 32 bytes
+Both secrets match: true

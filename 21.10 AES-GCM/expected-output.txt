@@ -1,0 +1,7 @@
+Enter a message: Attack at dawn
+Enter a password: correct horse
+
+Ciphertext: 42 bytes (12 IV + 14 message + 16 tag)
+Same message twice, same bytes? false
+Decrypted: Attack at dawn
+One byte changed: rejected (AEADBadTagException)

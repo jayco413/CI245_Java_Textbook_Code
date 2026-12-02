@@ -1,0 +1,6 @@
+Enter a message: Attack at dawn
+Enter a key or password: shortkey
+Choose a cipher (1 = TripleDES, 2 = AES): 2
+
+Encrypted: 42 bytes
+Decrypted: Attack at dawn

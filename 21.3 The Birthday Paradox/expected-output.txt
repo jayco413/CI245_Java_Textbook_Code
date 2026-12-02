@@ -1,0 +1,17 @@
+Chance that two people in a room share a birthday
+(10000 simulated rooms per size)
+
+People  Simulated   Exact
+    10      12.1%    11.7%
+    23      51.9%    50.7%
+    30      70.6%    70.6%
+    50      97.1%    97.0%
+    60      99.5%    99.4%
+   366     100.0%   100.0%
+
+SHA-256 cut down to its first 32 bits
+4294967296 possible hash values
+Collision after 116759 hashes
+  "message 43683" and "message 116758"
+  both hash to DCA35A58
+Square root of 2^32 is 65536

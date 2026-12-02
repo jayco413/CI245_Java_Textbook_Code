@@ -1,0 +1,10 @@
+Enter a message: Attack at dawn
+Enter a key or password: shortkey
+Choose a cipher (1 = TripleDES, 2 = AES): 1
+
+WARNING: TripleDES is vulnerable to attack, and NIST no
+longer allows it for new encryption. Choose AES instead.
+Key padded to: shortkey0000000000000000
+
+Encrypted: 16 bytes
+Decrypted: Attack at dawn

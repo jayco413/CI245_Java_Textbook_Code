@@ -1,0 +1,20 @@
+1. Diffie-Hellman over exponents (p = 23, g = 5)
+2. Elliptic-curve Diffie-Hellman (y^2 = x^3 + 2x + 2 mod 17)
+Choose a method: 1
+Enter Alice's private key (1-21): 6
+Enter Bob's private key (1-21): 15
+
+Method: Diffie-Hellman over exponents
+Public parameters: p = 23, g = 5
+
+Alice's private key is 6.
+Alice's public key is 8.
+Bob's private key is 15.
+Bob's public key is 19.
+
+Alice and Bob exchange public keys.
+
+Alice combines 19 with her private key: 2.
+Bob combines 8 with his private key: 2.
+
+Both know shared secret 2.
