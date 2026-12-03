@@ -1,4 +1,5 @@
 import javafx.application.Application;
+import javafx.application.Platform;
 import javafx.scene.image.PixelWriter;
 import javafx.scene.image.WritableImage;
 import javafx.scene.paint.Color;
@@ -13,12 +14,15 @@ public class PixelWriteDemo extends Application {
         int red = 255;
         int green = 255;
         int blue = 0;
+        int x = 0;
+        int y = 0;
 
         WritableImage image = new WritableImage(width, height);
         PixelWriter writer = image.getPixelWriter();
-        writer.setColor(0, 0, Color.rgb(red, green, blue));
+        writer.setColor(x, y, Color.rgb(red, green, blue));
 
         System.out.println("Wrote pixel (0,0): " + image.getPixelReader().getColor(0, 0));
+        Platform.exit();
     }
 
     public static void main(String[] args) {
