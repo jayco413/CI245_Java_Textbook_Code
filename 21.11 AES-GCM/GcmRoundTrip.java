@@ -11,7 +11,7 @@ import javax.crypto.spec.SecretKeySpec;
 public class GcmRoundTrip {
 
     public static void main(String[] args) throws GeneralSecurityException {
-        SecretKey key = keyFromPassword("correct horse", "salt");   // Section 21.9
+        SecretKey key = keyFromPassword("correct horse", "salt");   // Section 21.10
 
         byte[] iv = new byte[12];
         new SecureRandom().nextBytes(iv);                          // fresh every time
