@@ -1,0 +1,13 @@
+Enter a message for Bob to send: Attack at dawn
+
+Alice's public key: 1206 bytes
+Bob's encapsulation: 1088 bytes
+Bob's encrypted message: 42 bytes
+
+Shared key: 32 bytes
+Both keys match: true
+Alice decrypts: Attack at dawn
+
+One byte of the encapsulation changed.
+Both keys match: false
+Alice decrypts: rejected (AEADBadTagException)

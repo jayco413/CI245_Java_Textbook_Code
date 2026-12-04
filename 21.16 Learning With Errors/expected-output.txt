@@ -1,0 +1,33 @@
+Enter the secret Bob will send, as 0s and 1s: 1011
+Public modulus: q = 97
+Public matrix A:
+  [85, 85, 50]
+  [78,  1, 36]
+  [49, 50, 21]
+
+Alice's private key s = [1, 1, -1]
+Alice's small error e = [1, -1, -1]
+Alice's public key b = As + e mod 97 = [24, 42, 77]
+
+Bob sends bit 1 with r = [0, 1, 1], e1 = [-1, 0, 1], e2 = 0.
+  u = A^T r + e1 mod 97 = [29, 51, 58]
+  v = b . r + e2 + 1 x 48 mod 97 = 70
+Alice computes v - s . u mod 97 = 48, nearer 48 than 0: bit 1.
+
+Bob sends bit 0 with r = [-1, -1, 1], e1 = [-1, 1, -1], e2 = 0.
+  u = A^T r + e1 mod 97 = [79, 62, 31]
+  v = b . r + e2 + 0 x 48 mod 97 = 11
+Alice computes v - s . u mod 97 = 95, nearer 0 than 48: bit 0.
+
+Bob sends bit 1 with r = [1, 0, -1], e1 = [1, -1, -1], e2 = 1.
+  u = A^T r + e1 mod 97 = [37, 34, 28]
+  v = b . r + e2 + 1 x 48 mod 97 = 93
+Alice computes v - s . u mod 97 = 50, nearer 48 than 0: bit 1.
+
+Bob sends bit 1 with r = [1, 1, -1], e1 = [1, 0, 1], e2 = 0.
+  u = A^T r + e1 mod 97 = [18, 36, 66]
+  v = b . r + e2 + 1 x 48 mod 97 = 37
+Alice computes v - s . u mod 97 = 49, nearer 48 than 0: bit 1.
+
+Bob sent    1011
+Alice found 1011

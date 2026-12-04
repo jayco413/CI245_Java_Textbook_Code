@@ -1,0 +1,4 @@
+Public key: 1206 bytes
+Encapsulation: 1088 bytes
+Shared secret: 32 bytes
+Both secrets match: true
