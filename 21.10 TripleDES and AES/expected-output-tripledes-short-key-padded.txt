@@ -2,3 +2,8 @@ Enter a message: Attack at dawn
 Enter a TripleDES key: shortkey
 Key padded to: shortkey0000000000000000
 Encrypted (hex): 62287C91EC76525E6DBABD024EE18295
+Decrypted check: Attack at dawn
+Enter an AES password: correct horse
+Enter a salt: salt
+Encrypted (hex): A2AB84362A89D737AA1ABE2341779DA9
+Decrypted check: Attack at dawn
